@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bungee&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Pratique M8</h1>
+      </header>
+      <form id="form-contatos">
+        <label for="input-nome">Nome:</label>
+        <input type="text" id="input-nome" name="name" required />
+        <label for="input-telefone">Telefone:</label>
+        <input
+          type="tel"
+          id="input-telefone"
+          name="input-telefone"
+          placeholder="11 9 1234-5678"
+          pattern="\d{2}\s\d\s\d{4}-\d{4}"
+          required
+        />
+        <button type="submit">Adicionar</button>
+      </form>
+      <table>
+        <thead>
+          <tr>
+            <th>Nome</th>
+            <th>Telefone</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <script src="./script.js"></script>
+  </body>
+</html>
